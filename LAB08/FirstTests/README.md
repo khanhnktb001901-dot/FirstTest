@@ -1,5 +1,6 @@
 <!-- Thay YOUR_GITHUB_USERNAME và YOUR_REPOSITORY bằng tài khoản/repository thật sau khi push -->
-[![Selenium NUnit Tests](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY/actions/workflows/tests.yml/badge.svg)](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY/actions/workflows/tests.yml)
+[![CI Tests](https://github.com/khanhkhtb001901-dot/FirstTest/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/khanhkhtb001901-dot/FirstTest/actions/workflows/tests.yml)
+
 
 # FirstTests – Selenium C# Automation Framework
 
