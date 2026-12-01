@@ -1,4 +1,6 @@
-﻿using OpenQA.Selenium;
+﻿
+using System;
+using OpenQA.Selenium;
 using OpenQA.Selenium.Chrome;
 using OpenQA.Selenium.Firefox;
 
@@ -23,6 +25,9 @@ namespace FirstTests.Core
                     if (cfg.Headless)
                     {
                         chromeOptions.AddArgument("--headless=new");
+                        chromeOptions.AddArgument("--no-sandbox");
+                        chromeOptions.AddArgument("--disable-dev-shm-usage");
+                        chromeOptions.AddArgument("--disable-gpu");
                     }
 
                     chromeOptions.AddArgument(
